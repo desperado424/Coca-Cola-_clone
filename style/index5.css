@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.header-container{
+    background-image: url(../alban-from-japan-eua7s15PkZM-unsplash.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* width: 100%;  */
+    height: 70vh;
+
+}
+
+.overlay{
+    width: 100%;
+    height: 70vh; 
+    background-color: rgba(184, 197, 188, 0.1);
+}  
+
+.logo-container>h1{
+    color: rgb(87, 87, 142);
+    text-align: center;
+    padding-top: 20px;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.Description{
+    width: 30%;
+    padding-top: 240px;
+    margin-left: 850px;
+    color: rgb(201, 38, 71);
+    font-size: 10px;
+}
+
+.description-text{
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(119, 194, 44);
+}
+
+.about-section{
+    background-color: #EBEFEE;
+    width: 100%;
+    height: 60vh;
+}
+
+.about-heading{
+    padding-top: 50px;
+    padding-left: 250px;
+    color: rgb(63, 63, 169);
+}
+
+.about-description{
+    width: 500px;
+    margin-left: 450px;
+}
+
+.cntact-section{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+}
+
+.contact-heading{
+    color: rgb(63, 63, 169);
+    padding-left: 240px;
+    padding-top: 50px;
+}
+
+.contact-form{
+    padding-left: 455px;
+}
+
+.input-area{
+    width: 250px;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+
+}
+
+#message{
+    width: 250px;
+    margin-left: 53px;
+    border: 2px solid #000;
+}
+
+.submit-btn{
+    background-color: red;
+    font-size: x-large;
+    color: white;
+    margin-top: 10px;
+    width: 150px;
+    height: 40px;
+    border-radius: 6px;
+    margin-left: 95px;
+}
+
+.submit-btn:hover{
+    background-color: #000;
+}
+
+.footer-container{
+    background-color: rgb(182, 180, 180);
+    width: 100%;
+    height: 10vh;
+    margin-top: 8px;
+}
+
+.close-section>p{
+    font-size: large;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 20px;
+    color: #000; 
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.close-section img{
+    color: white;
+    width: 1.1%;
+    font-weight: bold;
+
+}

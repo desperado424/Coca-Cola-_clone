@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: orchid;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .logo img {
+    width: 160px;
+  }
+  
+  /* Hide checkbox */
+  .side-menu {
+    display: none;
+  }
+  
+  .hamb {
+    display: none;
+    cursor: pointer;
+    z-index: 1100;
+  }
+  
+  .hamb-line {
+    background: #000;
+    height: 3px;
+    width: 30px;
+    display: block;
+    position: relative;
+    transition: all 0.3s ease-out;
+  }
+  
+  .hamb-line::before,
+  .hamb-line::after {
+    content: "";
+    background: #000;
+    height: 3px;
+    width: 30px;
+    position: absolute;
+    transition: all 0.3s ease-out;
+  }
+  
+  .hamb-line::before {
+    top: -10px;
+  }
+  
+  .hamb-line::after {
+    top: 10px;
+  }
+  
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    background-color: orange;
+  }
+  
+  .menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 20px;
+    color: #000;
+  }
+  
+  .menu a:hover {
+    color: red;
+  }
+  
+  .icons {
+    display: flex;
+    align-items: center;
+  }
+  
+  .icons img {
+    width: 17px;
+    height: 17px;
+    margin: 0 10px;
+  }
+  
+  /* ========== Responsive for tablets and below ========== */
+  /* @media (max-width: 991px) {
+    .hamb {
+      display: block;
+      position: absolute;
+      top: 30px;
+      right: 40px;
+    }
+  
+    .nav {
+      flex-direction: column;
+      align-items: flex-start;
+      background: orange;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease-in-out;
+      width: 100%;
+    }
+  
+    .menu {
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .menu a {
+      padding: 15px 30px;
+      width: 100%;
+    }
+  
+    .icons {
+      padding: 10px 30px;
+      width: 100%;
+    }
+  
+    .side-menu:checked ~ .nav {
+      max-height: 500px;
+    }
+  
+    .side-menu:checked ~ .hamb .hamb-line {
+      background: transparent;
+    }
+  
+    .side-menu:checked ~ .hamb .hamb-line::before {
+      transform: rotate(-45deg);
+      top: 0;
+    }
+  
+    .side-menu:checked ~ .hamb .hamb-line::after {
+      transform: rotate(45deg);
+      top: 0;
+    }
+  }
+   */
